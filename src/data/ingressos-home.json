@@ -1,134 +1,122 @@
 [
   {
+    "titulo": "O Grande Desfile de Natal",
+    "subtitulo": "Uma noite de música, luzes e personagens natalinos em Gramado.",
+    "imagem": "/images/grande-desfile-de-natal/desfile-01.webp",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/o-grande-desfile-de-natal?bookingAgency=7906"
+  },
+  {
+    "titulo": "Nativitaten",
+    "subtitulo": "Espetáculo de Natal com música, águas dançantes e efeitos especiais.",
+    "imagem": "/images/nativitaten/nativitaten-01.webp",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/nativitaten?bookingAgency=7906"
+  },
+  {
     "titulo": "Lumni",
-    "subtitulo": "Luzes e cenários ao ar livre para curtir uma noite especial em família.",
+    "subtitulo": "Luzes e cenários ao ar livre para curtir uma noite especial.",
     "imagem": "/images/lumini.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/lumni?bookingAgency=5249"
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/lumni?bookingAgency=7906"
   },
   {
-    "titulo": "Vale dos Dinossauros",
-    "subtitulo": "Uma caminhada entre dinossauros em tamanho real e cenários naturais.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/passaporte-grupo-dreams-7-atracoes-gramado-descontos-01.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/vale-dos-dinossauros-canela?bookingAgency=5249"
+    "titulo": "Olivas de Gramado",
+    "subtitulo": "Natureza, experiências e belas paisagens na Serra Gaúcha.",
+    "imagem": "/images/olivas/olivas_card.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/olivas?bookingAgency=7906"
   },
   {
-    "titulo": "Museu de Cera",
-    "subtitulo": "Personagens e celebridades de cera em cenários para suas fotos.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/museu-de-cera-dreamland-super-carros-c-carona-de-porsche-gramado-melhor-preco.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/museu-de-cera?bookingAgency=5249"
+    "titulo": "Acquamotion",
+    "subtitulo": "Diversão aquática para aproveitar em família em qualquer estação.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/acquamotion?bookingAgency=7906"
   },
   {
-    "titulo": "Terra Mágica Florybal",
-    "subtitulo": "Personagens, dinossauros e cenários de fantasia para explorar em família.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/bondinhos-skyglass-jolimont-canela-cupons.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/parque-terra-magica-florybal?bookingAgency=5249"
+    "titulo": "O Brilho do Natal",
+    "subtitulo": "Uma experiência natalina iluminada para toda a família.",
+    "imagem": "/images/natal-luz-banner.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/o-brilho-do-natal?bookingAgency=7906"
   },
   {
-    "titulo": "NBA Park",
-    "subtitulo": "Atrações interativas para conhecer e se divertir com o universo do basquete.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/nba-park-exceed-park-selfie-gramado-gramado-ofertas.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/nba-park?bookingAgency=5249"
-  },
-  {
-    "titulo": "Mini Mundo",
-    "subtitulo": "Um parque ao ar livre repleto de construções e paisagens em miniatura.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/1782739377724-7130z6h0bph.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/mini-mundo?bookingAgency=5249"
+    "titulo": "Bondinhos Canela",
+    "subtitulo": "Um passeio panorâmico com vista para a Cascata do Caracol.",
+    "imagem": "/images/bondinhos.avif",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/bondinhos-canela?bookingAgency=7906"
   },
   {
     "titulo": "Space Adventure",
-    "subtitulo": "Uma viagem pela exploração espacial, com peças da NASA e atividades interativas.",
+    "subtitulo": "Uma viagem pelo universo e pela história da exploração espacial.",
     "imagem": "/images/spaceadventure/space01.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/space-adventure?bookingAgency=5249"
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/space-adventure?bookingAgency=7906"
+  },
+  {
+    "titulo": "Snowland",
+    "subtitulo": "Neve e atrações de inverno para curtir em qualquer época do ano.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/snowland?bookingAgency=7906"
+  },
+  {
+    "titulo": "Parque do Caracol",
+    "subtitulo": "Trilhas e mirantes em meio à natureza de Canela.",
+    "imagem": "/images/skyglass/skyglass.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/parque-do-caracol?bookingAgency=7906"
+  },
+  {
+    "titulo": "Garden Park",
+    "subtitulo": "Jardins e caminhos tranquilos para passear em meio à natureza.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/garden-park?bookingAgency=7906"
   },
   {
     "titulo": "Alpen Park",
     "subtitulo": "Aventura e atrações para a família nas paisagens de Canela.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/1786560810556-ht234z1dif4.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/alpen-park?bookingAgency=5249"
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/alpen-park?bookingAgency=7906"
   },
   {
-    "titulo": "Parque Criamigos",
-    "subtitulo": "Diversão e descobertas em um parque dedicado ao universo dos ursinhos.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/oficina-criamigos-gramado-cupons-02.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/parque-criamigos?bookingAgency=5249"
+    "titulo": "Mini Mundo",
+    "subtitulo": "Um parque ao ar livre repleto de construções em miniatura.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/mini-mundo?bookingAgency=7906"
   },
   {
-    "titulo": "Super Carros",
-    "subtitulo": "Uma exposição de carros esportivos para quem é apaixonado por motores.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/object/public/product-images/products/super-carros-gramado-cupons-02.webp",
-    "linkOficial": "https://parksnet.com.br/destino/serra-gaucha/super-carros?bookingAgency=5249"
+    "titulo": "Parque Terra Mágica Florybal",
+    "subtitulo": "Personagens, dinossauros e cenários de fantasia para explorar.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/parque-terra-magica-florybal?bookingAgency=7906"
   },
   {
-    "titulo": "Snowland",
-    "subtitulo": "Neve o ano inteiro em um parque temático para toda a família.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/render/image/public/product-images/products/1788357118532-q366rrkc9m.webp?width=800&resize=contain&quality=80",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/snowland"
+    "titulo": "Passaporte Grupo Dreams – 7 atrações",
+    "subtitulo": "Aproveite sete atrações do Grupo Dreams com um só passaporte.",
+    "imagem": "/images/grupo-dreams-passaporte.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/passaporte-grupo-dreams-7-atracoes?bookingAgency=7906"
   },
   {
-    "titulo": "Acquamotion",
-    "subtitulo": "Piscinas termais cobertas e ao ar livre em um parque aquático temático.",
-    "imagem": "https://myjcwvyyspwituevmdeu.supabase.co/storage/v1/render/image/public/product-images/products/1788354752804-xb9zzwx4elk.webp?width=800&resize=contain&quality=80",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/acquamotion"
-  },
-  {
-    "titulo": "Skyglass Canela",
-    "subtitulo": "Vista panorâmica do Vale da Ferradura a partir da plataforma de vidro.",
-    "imagem": "/images/skyglass/skyglass.jpg",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/skyglass"
-  },
-  {
-    "titulo": "Bondinhos Canela",
-    "subtitulo": "Passeio aéreo com vista para a Cascata do Caracol e a natureza da região.",
-    "imagem": "/images/bondinhos.avif",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/bondinhos-canela"
-  },
-  {
-    "titulo": "Parque do Caracol",
-    "subtitulo": "Trilhas, mirantes e paisagens ao redor da famosa Cascata do Caracol.",
-    "imagem": "/images/bondinhos.avif",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/parque-do-caracol"
-  },
-  {
-    "titulo": "Mundo a Vapor",
-    "subtitulo": "Miniaturas e máquinas a vapor em uma visita pelo mundo da engenharia.",
-    "imagem": "/images/bondinhos.avif",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/mundo-a-vapor"
-  },
-  {
-    "titulo": "Jolimont",
-    "subtitulo": "Visita à vinícola com degustação e paisagens dos vinhedos de Canela.",
-    "imagem": "/images/jolimont/jolimont.jpg",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/jolimont"
-  },
-  {
-    "titulo": "Olivas de Gramado",
-    "subtitulo": "Natureza, olivais e experiências gastronômicas em um parque-fazenda.",
-    "imagem": "/images/olivas/olivas_card.jpg",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/olivas"
-  },
-  {
-    "titulo": "Nativitaten Natal Luz",
-    "subtitulo": "Espetáculo noturno do Natal Luz com música, luzes e efeitos especiais.",
-    "imagem": "/images/nativitaten/nativitaten-01.webp",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/nativitaten"
-  },
-  {
-    "titulo": "Vila da Mônica Gramado",
-    "subtitulo": "Parque temático com a Turma da Mônica e atrações para crianças.",
-    "imagem": "https://d335luupugsy2.cloudfront.net/cms/files/434197/1752601582/$bqovgdvnd0q",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/vila-da-monica"
+    "titulo": "Cristais de Gramado",
+    "subtitulo": "Conheça de perto a arte e a produção de peças em cristal.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/cristais-de-gramado?bookingAgency=7906"
   },
   {
     "titulo": "Aldeia do Papai Noel",
-    "subtitulo": "Uma visita temática para entrar no clima do Natal em Gramado.",
+    "subtitulo": "Um passeio natalino para encontrar o Papai Noel em Gramado.",
     "imagem": "/images/natal-luz-banner.jpg",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/aldeia-do-papai-noel"
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/aldeia-do-papai-noel?bookingAgency=7906"
   },
   {
-    "titulo": "Dreamland Ice Bar",
-    "subtitulo": "Bar de gelo com esculturas e ambientes temáticos para conhecer.",
-    "imagem": "/images/grupo-dreams-passaporte.jpg",
-    "linkOficial": "https://link.parksnet.com.br/tour-live/dreamland-ice-bar"
+    "titulo": "NBA Park",
+    "subtitulo": "Atrações interativas para entrar no universo do basquete.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/nba-park?bookingAgency=7906"
+  },
+  {
+    "titulo": "Super Carros",
+    "subtitulo": "Uma exposição de carros esportivos para quem ama motores.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/super-carros?bookingAgency=7906"
+  },
+  {
+    "titulo": "Mundo a Vapor",
+    "subtitulo": "Atrações e réplicas que contam a história das máquinas a vapor.",
+    "imagem": "/images/link_ingressos.jpg",
+    "linkOficial": "https://parksnet.com.br/serra-gaucha/mundo-a-vapor?bookingAgency=7906"
   }
 ]
